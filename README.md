@@ -1,12 +1,12 @@
 # REST Assured API
 
-Verify booking contracts, authentication and a complete reservation lifecycle at prices of 0, 1 and 275.
+I check whether a booking survives a full update (PUT) and whether a partial update (PATCH) leaves the other fields alone. Each test that writes data creates and removes its own booking.
 
 ## Recorded GitHub Actions run
 
-[6 checks passed, none failed or skipped](https://github.com/mostafa-mammdouh/rest-assured-api-framework/actions/runs/50322466024) on 2026-12-18 UTC. Job duration including setup was 13s.
+[7 checks passed, none failed or skipped](https://github.com/mostafa-mammdouh/rest-assured-api-framework/actions/runs/50327889437) on 2026-12-18 UTC. Job duration including setup was 15s.
 
-The three roundTrip cases each create, update and remove a separate booking.
+Three bookings start at prices of 0, 1 and 275. A fourth test requests breakfast and checks that the price, deposit, guest and dates stay the same in both the response and a fresh read.
 
 [CI report](report.html) · [Earlier local results](local-report.html) · [Screenshot](report.png) · [Workflow runs](https://github.com/mostafa-mammdouh/rest-assured-api-framework/actions)
 
