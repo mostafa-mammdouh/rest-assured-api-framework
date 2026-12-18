@@ -112,7 +112,7 @@ public class BookingTest {
   @Test(groups = "regression", dataProvider = "prices")
   public void roundTrip(int price) {
     if (
-      System.getenv("BOOKER_PASSWORD") == null
+      java.util.Objects.toString(System.getenv("BOOKER_PASSWORD"), "").isBlank() || java.util.Objects.toString(System.getenv("BOOKER_USER"), "").isBlank()
     ) throw new org.testng.SkipException("Demo login required");
     String token = api.token(),
       key = "QA" + UUID.randomUUID();
