@@ -1,0 +1,11 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+<modelVersion>4.0.0</modelVersion><groupId>qa</groupId><artifactId>rest-assured-api-framework</artifactId><version>1.0</version>
+<properties><maven.compiler.release>17</maven.compiler.release><project.build.sourceEncoding>UTF-8</project.build.sourceEncoding><groups>regression</groups></properties>
+<dependencies>
+<dependency><groupId>org.testng</groupId><artifactId>testng</artifactId><version>7.11.0</version></dependency>
+<dependency><groupId>io.rest-assured</groupId><artifactId>rest-assured</artifactId><version>5.5.6</version></dependency>
+<dependency><groupId>io.rest-assured</groupId><artifactId>json-schema-validator</artifactId><version>5.5.6</version></dependency>
+<dependency><groupId>com.fasterxml.jackson.core</groupId><artifactId>jackson-databind</artifactId><version>2.19.2</version></dependency>
+<dependency><groupId>io.qameta.allure</groupId><artifactId>allure-testng</artifactId><version>2.29.1</version></dependency>
+</dependencies><build><plugins><plugin><artifactId>maven-surefire-plugin</artifactId><version>3.5.3</version>
+<configuration><parallel>classes</parallel><threadCount>2</threadCount><groups>${groups}</groups></configuration></plugin></plugins></build></project>
