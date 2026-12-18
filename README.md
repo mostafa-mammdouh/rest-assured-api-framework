@@ -2,13 +2,13 @@
 
 Verify booking contracts, authentication and a complete reservation lifecycle at prices of 0, 1 and 275.
 
-## Recorded local run
+## Recorded GitHub Actions run
 
-2026-12-18 · 6 passed · 0 failed · 0 skipped · 15.33s
+[6 checks passed, none failed or skipped](https://github.com/mostafa-mammdouh/rest-assured-api-framework/actions/runs/50322466024) on 2026-12-18 UTC. Job duration including setup was 13s.
 
-Restful Booker · GET, POST, PUT, DELETE · Schema and latency
+The three roundTrip cases each create, update and remove a separate booking.
 
-[Execution report](report.html) · [Screenshot](report.png) · [Workflow runs](https://github.com/mostafa-mammdouh/rest-assured-api-framework/actions)
+[CI report](report.html) · [Earlier local results](local-report.html) · [Screenshot](report.png) · [Workflow runs](https://github.com/mostafa-mammdouh/rest-assured-api-framework/actions)
 
 ## Architecture
 
@@ -29,3 +29,5 @@ mvn test
 ```
 
 The workflow in .github/workflows runs on pushes and manual dispatch. Download its evidence artifact for that run. The checked-in report is a dated snapshot.
+
+CI requires a complete run. A failed or skipped test fails the evidence check.
